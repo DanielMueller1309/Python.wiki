@@ -5,6 +5,7 @@ Here are the steps to create an executable
 Install Pyinstaller using pip. In cmd, type
 
 > pip install pyinstaller
+
 Now, get the complete path of your python script file, Open cmd and type
 
 then put the next command
