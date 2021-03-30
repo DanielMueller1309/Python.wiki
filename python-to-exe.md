@@ -9,4 +9,4 @@ Now, get the complete path of your python script file, Open cmd and type
 
 then put the next command
 
-> pyinstaller --noconsole --onefile sound_recorder.py
+> pyinstaller --noconsole --onefile <file>
