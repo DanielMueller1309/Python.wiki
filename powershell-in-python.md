@@ -7,5 +7,5 @@ os.system('powershell.exe [command]')
 #### for scripts
 ```python
 import subprocess
-subprocess.Popen(['powershell.exe', 'C:\\Users\\danie\\OneDrive\\Pentest\\test.ps1'])
+subprocess.Popen(['powershell.exe', '<path>'])
 ```
