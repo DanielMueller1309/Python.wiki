@@ -184,3 +184,12 @@ The Tab key.
 
 __up__ = 0
 An up arrow key.
+
+#### Use keyboard and MouseController at same time:
+```python
+from pynput.keyboard import Key, Controller as KeyboardController
+from pynput.mouse import Button, Controller as MouseController
+
+keyboard = KeyboardController()
+mouse = MouseController()
+```
