@@ -193,3 +193,19 @@ from pynput.mouse import Button, Controller as MouseController
 keyboard = KeyboardController()
 mouse = MouseController()
 ```
+
+#### Keyboard Tab rebuild Prozedure for pyinstaller exe
+Prozedure:
+```python
+def key_tap(anzahl, keyname):
+    k = int(anzahl)
+    for j in range(k):
+        keyboard.press(keyname)
+        keyboard.release(keyname)
+```
+
+Maincode:
+```python
+# im Maincode dann die anzahl der Taps und danach den gewünschten key eintragen
+key_tap(12, Key.tab)
+```
