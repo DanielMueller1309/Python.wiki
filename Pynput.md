@@ -209,3 +209,21 @@ Maincode:
 # im Maincode dann die anzahl der Taps und danach den gewünschten key eintragen
 key_tap(12, Key.tab)
 ```
+
+#### Keyboard Combi of more keys in combination like alt + f4 or some else
+Prozedure:
+```python
+def key_combi(keyzahl, keys):
+    k = int(keyzahl)
+    for j in range(0, k):
+        keyboard.press(keys[j])
+    for j in range(0, k):
+        keyboard.release(keys[j])
+```
+
+Maincode:
+```python
+# signal in first character set the number of buttons to press
+# say in the brackets [...,...,...]  which key in order from left to right you want to press and release
+key_combi(2, [Key.alt_l, Key.f4])
+```
