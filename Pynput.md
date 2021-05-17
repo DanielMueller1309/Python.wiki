@@ -227,3 +227,4 @@ Maincode:
 # say in the brackets [...,...,...]  which key in order from left to right you want to press and release
 key_combi(2, [Key.alt_l, Key.f4])
 ```
+Quelle: https://pythonhosted.org/pynput/keyboard.html
