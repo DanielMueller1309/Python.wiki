@@ -10,7 +10,6 @@ chrome_driver ="<driverpath>"
 driver = webdriver.Chrome(chrome_driver, options=chrome_options)
 #driver.switch_to.window(driver.current_window_handle)
 driver.switch_to.window(driver.window_handles[0])
-title=driver.title
-time.sleep(1)
-print(driver.title)
+title = driver.title
+print(title)
 ```python
