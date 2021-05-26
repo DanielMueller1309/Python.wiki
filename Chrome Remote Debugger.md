@@ -2,7 +2,7 @@
 1. Add Chrome to PATH
     - über windows suchen umgebungsvariable `Path` bearbeiten und pfad zu `chrome.exe` hinzufügen.
       (ohne zusatz zur exe sonst geht es nicht, siehe obere beispiele in der `PATH` variable)(scheinbar nicht unter Linux nötig)
-
+1. - [chromedriver](https://chromedriver.chromium.org/downloads)  herrunterladen und an einem festen Pfad abspeichern welcher dann im jeweiligen script eingebunden werden kann.
 1. Launch browser with custom flags
     Winows:
     > chrome.exe --remote-debugging-port=9222 --user-data-dir="C:\selenum\ChromeProfile"
