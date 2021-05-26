@@ -4,14 +4,16 @@
       (ohne zusatz zur exe sonst geht es nicht, siehe obere beispiele in der `PATH` variable)(scheinbar nicht unter Linux nötig)
 
 1. Launch browser with custom flags
+    Winows:
     > chrome.exe --remote-debugging-port=9222 --user-data-dir="C:\selenum\ChromeProfile"
 
-    Linux: --user-data-dir="/home/<username>/.config/google-chrome"
+    Linux:
+    > google-chrome --remote-debugging-port=9222 --user-data-dir="/home/<username>/.config/google-chrome"
 
    - mit diesem command wird eine neue chrome session aufgemacht welche remote debugging auf port 9222 erlaubt.
    - danach dort mit Goggle Konto anmelden und dort weiterarbeiten.
    - unter [127.0.0.1:9222](http://127.0.0.1:9222) kann man in einem anderen browser nun auf die Debugging-Umgebung zugreifen
-   
+
 Code(Windows):
 ```python
 # PYTHON Example
